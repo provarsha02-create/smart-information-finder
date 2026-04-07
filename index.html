@@ -1,0 +1,113 @@
+<script>
+const colleges = [
+{
+name:"K Ramakrishnan College",
+location:"Trichy",
+dept:"CSE, ECE, Mechanical",
+fees:"₹80,000",
+placement:"75%",
+company:"TCS, Infosys"
+},
+{
+name:"SRM University",
+location:"Chennai",
+dept:"All Engineering",
+fees:"₹2,50,000",
+placement:"90%",
+company:"Amazon, Google"
+},
+{
+name:"VIT University",
+location:"Vellore",
+dept:"CSE, AI",
+fees:"₹2,00,000",
+placement:"95%",
+company:"Microsoft, Infosys"
+},
+
+// 🔽 Trichy Colleges Added
+
+{
+name:"MAM College of Engineering",
+location:"Trichy",
+dept:"CSE, Civil, Mechanical, EEE",
+fees:"₹75,000",
+placement:"70%",
+company:"HCL, Wipro"
+},
+{
+name:"Care College of Engineering",
+location:"Trichy",
+dept:"CSE, AI & DS, IT, ECE",
+fees:"₹90,000",
+placement:"80%",
+company:"TCS, Infosys, Wipro"
+},
+{
+name:"Oxford Engineering College",
+location:"Trichy",
+dept:"CSE, ECE, Mechanical",
+fees:"₹85,000",
+placement:"75%",
+company:"Infosys, TCS"
+},
+{
+name:"Anna University BIT Campus",
+location:"Trichy",
+dept:"CSE, ECE, Mechanical, Civil",
+fees:"₹60,000",
+placement:"85%",
+company:"TCS, Cognizant"
+},
+{
+name:"JJ College of Engineering",
+location:"Trichy",
+dept:"CSE, ECE, Mechanical",
+fees:"₹70,000",
+placement:"70%",
+company:"Wipro, Infosys"
+},
+{
+name:"Saranathan College of Engineering",
+location:"Trichy",
+dept:"CSE, ECE, Civil",
+fees:"₹80,000",
+placement:"85%",
+company:"TCS, Infosys"
+},
+{
+name:"Kurinji College of Engineering",
+location:"Trichy",
+dept:"CSE, IT, Mechanical",
+fees:"₹75,000",
+placement:"72%",
+company:"HCL, Wipro"
+}
+];
+
+function findCollege() {
+    let input = document.getElementById("collegeName").value.toLowerCase();
+    let result = "";
+
+    colleges.forEach(c => {
+        if (c.name.toLowerCase().includes(input)) {
+            result += `
+            <div class="result">
+                <h3>${c.name}</h3>
+                <p>📍 Location: ${c.location}</p>
+                <p>📚 Departments: ${c.dept}</p>
+                <p>💰 Fees: ${c.fees}</p>
+                <p>💼 Placement: ${c.placement}</p>
+                <p>🏢 Companies: ${c.company}</p>
+            </div>
+            `;
+        }
+    });
+
+    if(result === ""){
+        result = "<p>❌ No college found</p>";
+    }
+
+    document.getElementById("output").innerHTML = result;
+}
+</script>
