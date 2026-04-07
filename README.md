@@ -1,2 +1,2 @@
-https://varsha02.github.io/smart-information-finder/
+smart-information-finder
 engineering college  details website using html5
